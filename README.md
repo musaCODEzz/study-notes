@@ -33,7 +33,7 @@ PostgreSQL database for production.
 Create a Python web service from the repository root.
 
 - Build command: `pip install -r requirements.txt`
-- Start command: `python manage.py migrate && python manage.py collectstatic --no-input && gunicorn studynotes.wsgi:application`
+- Start command: `python manage.py migrate && python manage.py collectstatic --no-input && gunicorn studynotes.wsgi:application --bind 0.0.0.0:$PORT`
 
 Set these environment variables for the backend:
 
